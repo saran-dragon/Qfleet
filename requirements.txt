@@ -1,0 +1,8 @@
+streamlit==1.32.0
+folium==0.14.0
+streamlit-folium==0.18.0
+requests==2.31.0
+qiskit==0.46.0
+qiskit-optimization==0.6.0
+qiskit-ibm-runtime
+qiskit-algorithms
